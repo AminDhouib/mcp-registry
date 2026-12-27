@@ -1,0 +1,23 @@
+name: notifly
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: communication
+  tags:
+    - communication
+    - notifications
+    - email
+    - sms
+    - remote
+about:
+  title: Notifly
+  description: Notification workflows across email, SMS, push, in-app inbox and chat. Built by Devino Solutions.
+  icon: https://notifly.io/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://api.notifly.io/mcp
+oauth:
+  - provider: notifly
+    secret: notifly.personal_access_token
+    env: NOTIFLY_PERSONAL_ACCESS_TOKEN
