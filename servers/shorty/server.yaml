@@ -1,0 +1,23 @@
+name: shorty
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - video
+    - transcription
+    - summarization
+    - remote
+about:
+  title: Shorty
+  description: Summarize and transcribe videos, audio, web pages and documents, with timestamped key points and subtitles. Built by Devino Solutions.
+  icon: https://aishorty.com/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://aishorty.com/api/mcp
+oauth:
+  - provider: shorty
+    secret: shorty.personal_access_token
+    env: SHORTY_PERSONAL_ACCESS_TOKEN
