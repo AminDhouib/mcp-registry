@@ -1,0 +1,23 @@
+name: sendly
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: communication
+  tags:
+    - communication
+    - email
+    - transactional-email
+    - campaigns
+    - remote
+about:
+  title: Sendly
+  description: Send transactional and marketing email, and manage contacts and campaigns. Built by Devino Solutions.
+  icon: https://sendly.now/favicon/apple-touch-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://app.sendly.now/api/mcp
+oauth:
+  - provider: sendly
+    secret: sendly.personal_access_token
+    env: SENDLY_PERSONAL_ACCESS_TOKEN
