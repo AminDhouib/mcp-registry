@@ -1,1 +1,1 @@
-Docs: https://getuptimely.com/integrations
+Docs: https://getuptimely.com/mcp
